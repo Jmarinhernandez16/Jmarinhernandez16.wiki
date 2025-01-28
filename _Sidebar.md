@@ -2,6 +2,8 @@
 
 Acceso directo a las secciones principales.
 
+[Home](./Home)
+
 [Proyectos](./Proyectos)
 
 [Arquitectura](./Arquitectura)
